@@ -8,7 +8,7 @@ This wiki details how to create a new release for developers of the SwE toolbox.
 
  2. Merge in all the unmerged updates that will be part of the release using `git merge BRANCH_NAME` where `BRANCH_NAME` is replaced by the name of the branch to be added to that release.
 
- 3. Create a pull request from the `new_release_{{Version number}}` branch and document all the changes as an itemized list in the top comment. Note: the list of commits between the `new_release_{{Version number}}` branch and a given tag can be obtained with `git log --pretty=oneline new_release_{{Version number}}...vx.x.x` where `vx.x.x` must be replaced by the actual tag name. Please use one of the following prefixes for each item: 
+ 3. Create a pull request from the `new_release_{{Version number}}` branch and document all the changes as an itemized list in the top comment. Note: the list of commits between the `new_release_{{Version number}}` branch and a given tag can be obtained with `git log --pretty=oneline new_release_{{Version number}}...vx.x.x` where `vx.x.x` must be replaced by the actual tag name. Please make reference to all issues addressed and use one of the following prefixes for each item: 
     - `fix:` for updates that fix an error and 
     - `enh:` for other enhancements, 
     - `dev:` for fixes that only impact the GitHub repository and the development process (e.g. pull request templates). 
