@@ -1,4 +1,1 @@
-* **lP+ & lP-**: Images of -log10(voxel-wise uncorrected non-parametric P-values, positive or negative).
-* **lP_FWE+ & lP_FWE-**: Images of -log10(voxel-wise FWE-corrected non-parametric P-values, positive or negative). Here, FWE-corrected non-parametric P-values are the proportion of the wild bootstrap distribution for the maximal statistic which exceeds the statistic image at the voxel. 
-* **lP_FDR+ & lP_FDR-**: Images of -log10(voxel-wise FDR-corrected non-parametric P-values, positive or negative).
-* **lP_clusterFWE+ & lP_clusterFWE-**: Images of -log10(cluster-wise FWE-corrected non-parametric P-values, positive or negative). 
+Please see the [SwE manual](http://www.nisox.org/Software/SwE/man) for a full list of file descriptions. 
