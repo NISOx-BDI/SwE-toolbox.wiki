@@ -1,5 +1,7 @@
 Welcome to the SwE wiki!
 
+This wiki details how to create a new release for developers of the SwE toolbox. For a full users guide to the SwE toolbox, please see [the NISOx website](http://www.nisox.org/Software/SwE)!
+
 # How to create a new release
  1. Create a new branch called `new_release_{{Version number}}` out of `master`, where `{{Version number}}` is replaced with the version number of SwE you intend on making a release for.
  2. Merge in all the unmerged updates that will be part of the release using `git merge BRANCH_NAME` where `BRANCH_NAME` is replaced by the name of the branch to be added to that release.
