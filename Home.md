@@ -26,6 +26,7 @@ This wiki details how to create a new release for developers of the SwE toolbox.
  9. Go to https://github.com/NISOx-BDI/SwE-toolbox/releases 
 
  10. Click `Draft a new release` and fill in: 
+
     - Tag version: vX.X.X (where `X.X.X is the actual version)
     - Target: master (keep default value)
     - Release title: Version X.X.X (where `X.X.X is the actual version)
