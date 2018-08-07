@@ -1,4 +1,22 @@
-Welcome to the SwE-toolbox wiki! 
+Welcome to the SwE wiki!
 
-If you want some additional information on this wiki, please request it by adding a new issue requesting the specific piece of information that is wanted. We will do the best we can to add the requested information asap.
-
+# How to create a new release
+ 1. Create a new branch called `new_release_{{Version number}}` out of `master`, where `{{Version number}}` is replaced with the version number of SwE you intend on making a release for.
+ 2. Merge in all the unmerged updates that will be part of the release using `git merge BRANCH_NAME` where `BRANCH_NAME` is replaced by the name of the branch to be added to that release.
+ - Create a pull request from the `new_release_{{Version number}}` branch and document all the changes as an itemized list in the top comment. Note: the list of commits between the `new_release_{{Version number}}` branch and a given tag can be obtained with `git log --pretty=oneline new_release_{{Version number}}...Version x.x.x` where `Version x.x.x` must be replaced by the actual tag name. Please use one of the following prefixes for each item: 
+    - `fix:` for updates that fix an error and 
+    - `enh:` for other enhancements, 
+    - `dev:` for fixes that only impact the GitHub repository and the development process (e.g. pull request templates). 
+ 3. Wait for the Travis testing suite to run.
+ 4. If any test fails, update the code and iterate 3-4 until all tests pass.
+ 5. Increment SwE version number in line 50 of `swe.m` and add/commit/push this update.
+ 6. Change the title of the pull request into `Release SwE Version X.X.X` where X.X.X if the number of the version to be released.
+ 7. Merge the pull request into `master`.
+ 8. Go to https://github.com/NISOx-BDI/SwE-toolbox/releases 
+ 9. Click `Draft a new release` and fill in:
+   - Tag version: vX.X.X (where `X.X.X is the actual version)
+   - Target: master (keep default value)
+   - Release title: Version X.X.X (where `X.X.X is the actual version)
+   - Describe this release: copy/paste the itemized list from the corresponding merged PR.
+ 9. Click on `Publish release`
+ 10. Modify link to the `zip` on SwE website.
