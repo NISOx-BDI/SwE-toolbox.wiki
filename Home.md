@@ -20,5 +20,5 @@ This wiki details how to create a new release for developers of the SwE toolbox.
    - Target: master (keep default value)
    - Release title: Version X.X.X (where `X.X.X is the actual version)
    - Describe this release: copy/paste the itemized list from the corresponding merged PR.
- 9. Click on `Publish release`
- 10. Modify link to the `zip` on SwE website.
+ 10. Click on `Publish release`
+ 11. Modify link to the `zip` on SwE website.
