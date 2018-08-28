@@ -17,7 +17,7 @@ This wiki details how to create a new release for developers of the SwE toolbox.
 
  5. If any test fails, update the code and iterate 3-4 until all tests pass.
 
- 6. Increment SwE version number in line 50 of `swe.m` and add/commit/push this update.
+ 6. Increment SwE version number in line 10 of `swe.m` and add/commit/push this update.
 
  7. Change the title of the pull request into `Release SwE Version X.X.X` where X.X.X if the number of the version to be released.
 
