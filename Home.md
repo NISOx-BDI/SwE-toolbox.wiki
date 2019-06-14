@@ -4,7 +4,7 @@ This wiki details how to create a new release for developers of the SwE toolbox.
 
 # How to create a new release
 
- 1. Create a new branch called `new_release_{{Version number}}` out of `master`, where `{{Version number}}` is replaced with the version number of SwE you intend on making a release for.
+ 1. Create a new branch called `new_release_{{Version number}}` out of `master`, where `{{Version number}}` is replaced with the version number of SwE you intend on making a release for. The version number increase should follow the versioning system described in https://en.m.wikipedia.org/wiki/Software_versioning. Roughly speaking,   the version number should go up by 0.0.1 for fixed bugs & developer fixes and by 0.1.0 when new features are added to the toolbox.
 
  2. Merge in all the unmerged updates that will be part of the release using `git merge BRANCH_NAME` where `BRANCH_NAME` is replaced by the name of the branch to be added to that release.
 
